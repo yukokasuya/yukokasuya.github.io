@@ -43,7 +43,8 @@ Research interests
   <span class="tag">Presidentialism</span>
   <span class="tag">Party Politics</span>
   <span class="tag">Disinformation</span>
-  <span class="tag">Southeast Asia</span>
+  <span class="tag">Southeast Asia</span
+ <span class="tag">East Asia</span> 
   <span class="tag">The Philippines</span>
   <span class="tag">Japan</span>
 </div>
@@ -53,8 +54,7 @@ Research interests
   <div class="pub-card"><div class="pub-card__title">Support for Executive Aggrandizement under Weak Polarization</div><div class="pub-card__meta">Ogura, Ikuma, Hirofumi Miwa and <strong>Yuko Kasuya</strong> · <em>Journal of Elections, Public Opinion and Parties</em>, 1–24 (2026) · <a href="https://doi.org/10.1080/17457289.2026.2710220" target="_blank" rel="noopener">DOI</a></div></div>
   <div class="pub-card"><div class="pub-card__title">Lingua Franca of Ideology? Common and Country-Specific Measures of Symbolic and Operational Ideology in Asian and Western Countries</div><div class="pub-card__meta">Ogura, Ikuma, Hirofumi Miwa, Tetsuro Kobayashi and <strong>Yuko Kasuya</strong> · <em>Public Opinion Quarterly</em>, 90(SI), 924–954 (2026) · <a href="https://doi.org/10.1093/poq/nfag049" target="_blank" rel="noopener">DOI</a></div></div>
   <div class="pub-card"><div class="pub-card__title">Voting for Gender Balancing? The Effect of a Multiple-Vote System on Women's Representation</div><div class="pub-card__meta">Ono, Yoshikuni, <strong>Yuko Kasuya</strong> and Hirofumi Miwa · <em>Political Science Research and Methods</em> (2026) · <a href="https://doi.org/10.1017/psrm.2026.10108" target="_blank" rel="noopener">DOI</a></div></div>
-  <div class="pub-card"><div class="pub-card__title">Digital Governance in the Philippines: Empowering and Silencing</div><div class="pub-card__meta"><strong>Kasuya, Yuko</strong> · in A'an Suryana ed., <em>The State and Digital Governance in Southeast Asia</em>, Routledge, 104–119 (2026) · <a href="https://doi.org/10.4324/9781003782391-10" target="_blank" rel="noopener">DOI</a></div></div>
-  <div class="pub-card"><div class="pub-card__title">Handbook of Autocratization in Southeast Asia</div><div class="pub-card__meta"><strong>Kasuya, Yuko</strong> and Netina Tan, eds. · Routledge (2025)</div></div>
+<div class="pub-card"><div class="pub-card__title">Handbook of Autocratization in Southeast Asia</div><div class="pub-card__meta"><strong>Kasuya, Yuko</strong> and Netina Tan, eds. · Routledge (2025)</div></div>
 </div>
 
 Contact
