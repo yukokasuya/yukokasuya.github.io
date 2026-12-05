@@ -2,6 +2,7 @@
 permalink: /
 title: "Yuko Kasuya"
 author_profile: true
+alt_url: /ja/
 redirect_from:
   - /about/
   - /about.html

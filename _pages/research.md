@@ -3,6 +3,7 @@ layout: archive
 title: "Research"
 permalink: /research/
 author_profile: true
+alt_url: /ja/research/
 ---
 
 My research examines how political institutions shape the fate of democracy, with a focus on Southeast and East Asia.

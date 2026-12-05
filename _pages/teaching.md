@@ -3,6 +3,7 @@ layout: archive
 title: "Teaching"
 permalink: /teaching/
 author_profile: true
+alt_url: /ja/teaching/
 ---
 
 Waseda University (2026–present)

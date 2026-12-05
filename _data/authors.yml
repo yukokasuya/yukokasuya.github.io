@@ -1,18 +1,9 @@
 # Authors
 
-Name Name:
-  name        : "Name Name"
-  uri         : "https://name.com"
-  email       : "name@name.com"
-  bio         : "This is the first name."
-  avatar      : "bio-photo-2.jpg"
-  twitter     : "name"
-  google_plus : "Name"
-
-Name2 Name2:
-  name        : "Name2 Name2"
-  email       : "name2@name2.com"
-  bio         : "I ordered what?"
-  avatar      : "bio-photo.jpg"
-  twitter     : "name2"
-  google_plus : "Name"
+kasuya_ja:
+  name        : "粕谷 祐子"
+  bio         : "早稲田大学政治経済学術院 教授"
+  avatar      : "kasuya-profile-2026.jpg"
+  location    : "東京"
+  employer    : "早稲田大学"
+  email       : "yukokasuya@waseda.jp"

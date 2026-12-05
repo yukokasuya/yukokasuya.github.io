@@ -3,6 +3,7 @@ layout: archive
 title: "Leadership & Service"
 permalink: /leadership/
 author_profile: true
+alt_url: /ja/leadership/
 ---
 
 International Political Science Association (IPSA)

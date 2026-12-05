@@ -3,6 +3,7 @@ layout: archive
 title: "Publications"
 permalink: /publications/
 author_profile: true
+alt_url: /ja/publications/
 ---
 
 Books
