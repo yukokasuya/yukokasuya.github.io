@@ -23,7 +23,7 @@ Recent publications
 ------
 * "Voting for gender balancing? The effect of a multiple-vote system on women's representation" (with Yoshikuni Ono and Hirofumi Miwa), *Political Science Research and Methods*, 2026. [DOI](https://doi.org/10.1017/psrm.2026.10108)
 * "Lingua Franca of Ideology? Common and Country-Specific Measures of Symbolic and Operational Ideology in Asian and Western Countries" (with Ikuma Ogura, Hirofumi Miwa, and Tetsuro Kobayashi), *Public Opinion Quarterly*, 2026. [DOI](https://doi.org/10.1093/poq/nfag049)
-* "Democratic Backsliding Under Weak Polarization: Evidence from a Survey Experiment" (with Hirofumi Miwa and Ikuma Ogura), *Journal of Elections, Public Opinion & Parties*, forthcoming.
+* "Support for Executive Aggrandizement under Weak Polarization" (with Ikuma Ogura and Hirofumi Miwa), *Journal of Elections, Public Opinion and Parties*, 2026, pp. 1–24. [DOI](https://doi.org/10.1080/17457289.2026.2710220)
 * *Handbook of Autocratization in Southeast Asia*, co-edited with Netina Tan, Routledge, 2025.
 * *Decolonization and Regime Change in Asia* (editor), Springer, 2025.
 

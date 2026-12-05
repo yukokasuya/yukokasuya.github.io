@@ -25,9 +25,9 @@ Books
 
 Journal articles
 ------
-* "Democratic Backsliding Under Weak Polarization: Evidence from a Survey Experiment" (with Hirofumi Miwa and Ikuma Ogura), *Journal of Elections, Public Opinion & Parties*, forthcoming.
+* "Support for Executive Aggrandizement under Weak Polarization" (with Ikuma Ogura and Hirofumi Miwa), *Journal of Elections, Public Opinion and Parties*, 2026, pp. 1–24. [DOI](https://doi.org/10.1080/17457289.2026.2710220)
 * "Voting for gender balancing? The effect of a multiple-vote system on women's representation" (with Yoshikuni Ono and Hirofumi Miwa), *Political Science Research and Methods*, 2026. [DOI](https://doi.org/10.1017/psrm.2026.10108)
-* "Lingua Franca of Ideology? Common and Country-Specific Measures of Symbolic and Operational Ideology in Asian and Western Countries" (with Ikuma Ogura, Hirofumi Miwa, and Tetsuro Kobayashi), *Public Opinion Quarterly*, 2026. [DOI](https://doi.org/10.1093/poq/nfag049)
+* "Lingua Franca of Ideology? Common and Country-Specific Measures of Symbolic and Operational Ideology in Asian and Western Countries" (with Ikuma Ogura, Hirofumi Miwa, and Tetsuro Kobayashi), *Public Opinion Quarterly*, 90 (SI): 924–954, 2026. [DOI](https://doi.org/10.1093/poq/nfag049)
 * "Time Series Sentiment Analysis of YouTube Videos in the 2024 Indonesian Presidential Election" (with Zaidan Yahya, Tomoyoshi Akiba, Yasutomo Kimura, Yuki Mikiya, Kota Mori, and Mitsuo Yoshida), *2025 12th International Conference on Advanced Informatics: Concept, Theory and Application (ICAICTA)*, 2025, pp. 1–6. [DOI](https://doi.org/10.1109/ICAICTA67604.2025.11335142)
 * "Analyzing Gender Gaps in Bicameral Legislatures: How Asymmetrical Institutions Affect the Supply and Demand for Female Candidates" (with Yoshikuni Ono and Hirofumi Miwa), *Legislative Studies Quarterly*, 2025. [DOI](https://doi.org/10.1111/lsq.12493)
 * "Introduction: Democratic backsliding in Southeast Asia" (with Netina Tan), *Asian Journal of Comparative Politics*, 2024. [DOI](https://doi.org/10.1177/20578911231223771)
@@ -59,6 +59,7 @@ Journal articles
 
 Book chapters
 ------
+* "Digital Governance in the Philippines: Empowering and Silencing," in A'an Suryana ed., *The State and Digital Governance in Southeast Asia*, Routledge, 2026, pp. 104–119. [DOI](https://doi.org/10.4324/9781003782391-10)
 * "Democratization in Asia," in Ryo Sahashi, Yasuhiro Matsuda, and Waka Aoyama eds., *Asia Rising: A Handbook of History and International Relations in East, South and Southeast Asia*, Springer Nature, 2024, pp. 221–235.
 * "China Factor in the Philippines," in Ryosei Kokubun ed., *China Factor: Political Economy of Asia-domino*, Nikkei Publishing, 2024, pp. 91–108 (in Japanese).
 * "Democracy," in Kazuya Nakamizo and Ryo Sahashi eds., *Key Concepts to Understand the Contemporary World*, Iwanami Shoten, 2024, pp. 59–82 (in Japanese).
@@ -80,6 +81,7 @@ Book chapters
 
 Working papers
 ------
+* "Partisan Misperception in Knowledge Gap and Biased Information Processing" (with Shinnosuke Kikuchi, Daiki Kishishita, and Yesola Kweon), SSRN Working Paper, 2026. [DOI](https://doi.org/10.2139/ssrn.7390245)
 * "Distrusting the Out-Party: Partisan Disbelief and Biased Information Processing" (with Shinnosuke Kikuchi, Daiki Kishishita, and Yesola Kweon), SSRN Working Paper No. 5617450, 2026. Under review.
 * "Sexist Politicians and Social Pressure: The Impact of Laughing at a 'Rape Joke'" (with Hirofumi Miwa and Cleo Calimbahin). Under review.
 * "Re-examining the Relationship between Polarization and Democratic Backsliding" (with Hirofumi Miwa and Ikuma Ogura).
