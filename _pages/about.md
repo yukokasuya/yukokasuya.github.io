@@ -30,7 +30,7 @@ I am Professor of Political Science in the Faculty of Political Science and Econ
 
 My research focuses on comparative politics, with particular attention to regime transition, democratic backsliding, political institutions, electoral systems, and party politics. My regional focus is Southeast Asia, especially the Philippines, and East Asia, especially Japan.
 
-Before joining Waseda in 2026, I taught at Keio University for over two decades. I received my Ph.D. in International Affairs from the University of California, San Diego, and have held visiting positions at Stanford University's Center on Democracy, Development, and the Rule of Law, the V-Dem Institute at the University of Gothenburg, De La Salle University, and Ateneo de Manila University. I also translated Arend Lijphart's *Patterns of Democracy* into Japanese.
+Before joining Waseda in 2026, I taught at Keio University for over two decades. I received my Ph.D. in International Affairs from the University of California, San Diego, and have held visiting positions at Stanford University's Center on Democracy, Development, and the Rule of Law, the V-Dem Institute at the University of Gothenburg, De La Salle University, and Ateneo de Manila University. 
 
 Research interests
 ------
