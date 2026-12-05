@@ -82,7 +82,6 @@ Book chapters
 Working papers
 ------
 * "Partisan Misperception in Knowledge Gap and Biased Information Processing" (with Shinnosuke Kikuchi, Daiki Kishishita, and Yesola Kweon), SSRN Working Paper, 2026. [DOI](https://doi.org/10.2139/ssrn.7390245)
-* "Distrusting the Out-Party: Partisan Disbelief and Biased Information Processing" (with Shinnosuke Kikuchi, Daiki Kishishita, and Yesola Kweon), SSRN Working Paper No. 5617450, 2026. Under review.
 * "Sexist Politicians and Social Pressure: The Impact of Laughing at a 'Rape Joke'" (with Hirofumi Miwa and Cleo Calimbahin). Under review.
 * "Re-examining the Relationship between Polarization and Democratic Backsliding" (with Hirofumi Miwa and Ikuma Ogura).
 * "A New Measure of Country-Level Affective Polarization" (with Hirofumi Miwa and Ikuma Ogura).
