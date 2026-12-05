@@ -55,6 +55,7 @@ Journal articles
 * "Patronage of the Past and Future: Legislators' Decision to Impeach President Estrada of the Philippines," *The Pacific Review*, 18-4: 521–540, 2005.
 * "Measuring Party Linkage across Districts: Some Party System Inflation Indices and their Properties" (with Johannes Moenius), *Party Politics*, 10-5: 543–564, 2004.
 * "A Guide to the Constitutional Structures and Electoral Systems of East, South, and Southeast Asia" (with Allen Hicken), *Electoral Studies*, 22: 121–151, 2003.
+* "The 'Failure' of Agrarian Reform in Transitional Democracy, the Philippines, 1986–1992," *Institute of Social Studies Working Paper Series*, No. 194, Institute of Social Studies, The Netherlands, 1994.
 
 Book chapters
 ------
@@ -64,9 +65,18 @@ Book chapters
 * "East and Southeast Asia" (with Yi-ting Wang), in Aurel Croissant and Luca Tomini eds., *Routledge Handbook of Autocratization*, Routledge, 2024, pp. 564–574.
 * "Asian Electoral Systems" (with Benjamin Reilly), in David Law, Holning Lau and Alex Schwartz eds., *Oxford Handbook of Constitutional Law in Asia*, Oxford University Press, 2023.
 * "State Formation," in Takeshi Kawanaka and Koichi Kawamura eds., *Modern History of Southeast Asia*, Minerva Publishing, 2020, pp. 43–61 (in Japanese).
+* "The Historical Origins of Democracy and Dictatorship in Southeast Asia," in *Keio-gijuku Daigaku Hougakubu Sousetsu 125-nen Kinen Koenshu*, Tokyo: Keio University Press, 2016, pp. 50–62 (in Japanese).
+* "Legislative Malapportionment in Asia: A Comparative Perspective" (with Yuta Kamahara), in Ronald Mendoza ed., *Building Inclusive Democracy*, Manila: De La Salle University Press, 2015, pp. 275–281.
+* "A Review of Research on Accountability Politics" (with Yuriko Takahashi), in Yuriko Takahashi ed., *Politics of Accountability Reform*, Tokyo: Yuhikaku, 2015 (in Japanese).
+* "Comparative Politics of Freedom of Information Legislation," in Yuriko Takahashi ed., *Politics of Accountability Reform*, Tokyo: Yuhikaku, 2015 (in Japanese).
+* "A Framework for Analyzing Presidential–Legislative Relations in Asia," in Yuko Kasuya ed., *Presidents, Assemblies, and Policy Making in Asia*, London: Palgrave-Macmillan, 2013.
+* "Afghanistan's Strong President and Weak Parties" (with John Kendall), in Yuko Kasuya ed., *Presidents, Assemblies, and Policy Making in Asia*, London: Palgrave-Macmillan, 2013.
+* "Democratic Consolidation in the Philippines: Who Supports Extra-Constitutional Government Change?," in Yuko Kasuya and Nathan Quimpo eds., *Politics of Change in the Philippines*, Manila: Anvil Publishing, 2010.
+* "A Comparative Framework for Analyzing Asian Presidents," in Yuko Kasuya ed., *Comparative Politics of Asian Presidents*, Kyoto: Minerva Publishing, 2010 (in Japanese).
+* "Civicness in Comparative Politics," in Yoshiaki Kobayashi, Hiroshi Tomita, and Yuko Kasuya eds., *Comparative Politics of Civil Society*, Tokyo: Keio University Press, 2007 (in Japanese).
+* "Democratic Consolidation and Extra-Constitutional Government Change in the Philippines," in Yoshiaki Kobayashi, Hiroshi Tomita, and Yuko Kasuya eds., *Comparative Politics of Civil Society*, Tokyo: Keio University Press, 2007 (in Japanese).
 * "Weak Institutions and Strong Movements: The Case of Estrada's Impeachment in the Philippines," in Jody Baumgartner and Naoko Kada eds., *Checking Executive Power: Presidential Impeachment in Comparative Perspective*, New York: Praeger, 2003.
-
-For the complete list of book chapters, see the [CV](/files/KASUYA_CV.pdf).
+* "Models of Democratic Regime and their Application to Asian Countries," in *Asia and Democracy*, Tokyo: Institute of Developing Economies, 1998 (in Japanese).
 
 Working papers
 ------
@@ -76,6 +86,25 @@ Working papers
 * "A New Measure of Country-Level Affective Polarization" (with Hirofumi Miwa and Ikuma Ogura).
 * "Beyond Malapportionment and Gerrymandering: the Role of the Size of the Legislature in Partisan Electoral Manipulation in Malaysia" (with Chin-Huat Wong).
 * "Conditions of Successful Communist Movements in Asia: A Qualitative Comparative Analysis" (with Elena Korshenko and Jaemin Shim).
+
+Book reviews and short essays
+------
+* "Democratic backsliding in Asia," *Keizai Kyoshitsu* series, Nikkei, July 18, 2022 (in Japanese).
+* "Is Japan's 'Right Turn' Happening?" (with Gen Kobayashi, Joey Shimizu, and Kota Mori), *Democracy Brief*, 2021-1, V-Dem East Asia Regional Center (in Japanese).
+* "Koike's campaign for Tokyo governor corrodes Japanese democracy," Opinion, *Nikkei Asian Review*, June 26, 2020.
+* "Taiwan and Japan: Why the Big Gap in Handling the Pandemic?," *Gendai Bijinesu*, May 3, 2020 (in Japanese).
+* "Taiwan has a lot to teach Japan about coronavirus response" (with Hans Tung), Opinion, *Nikkei Asian Review*, April 20, 2020.
+* "The Philippine midterms and the new 'presidential bandwagon'" (with Julio C. Teehankee), *New Mandala*, May 28, 2019.
+* Review of *Party System Institutionalization in Asia: Democracies, Autocracies, and the Shadows of the Past*, Allen Hicken and Erik Martinez Kuhonta eds. (Cambridge University Press, 2015), *Japanese Journal of Political Science*, 18-1: 242–243, 2017.
+* "Prospects on the Philippines' Duterte Administration," *Komei*, August Issue, 41–56, 2016 (in Japanese).
+* Review of *Political Order and Political Decay* by Francis Fukuyama, *Nenpo Seijigaku*, 2016-I: 258–261 (in Japanese).
+* Review of *Presidentialism in Japan's Local Governments*, *Leviathan*, 51: 185–188, 2012 (in Japanese).
+* "State-building in Developing Countries," *World Trend*, Institute of Developing Economies, 190: 29–32, 2011 (in Japanese).
+* Review of *Thinking about Democracy* by Arend Lijphart (Routledge, 2008), *Senkyo Kenkyu*, 24-2: 118–119 (in Japanese).
+* "Democracy Promotion Foreign Assistance and Japan's ODA," *Sanshokuki*, 727: 15–20, 2008 (in Japanese).
+* "Elections in Asia: Philippines' 'Unusual' Mixed System," *Senkyo Kenkyu*, 23: 148–150, 2008 (in Japanese).
+* Review of *Crony Capitalism* by David Kang (Cambridge University Press, 2002), *Japanese Journal of Political Science*, 4-1: 161–164, 2003.
+* Review of *Booty Capitalism* by Paul Hutchcroft (Cornell University Press, 1998), *Kokka Gakkai Zasshi*, 113-3/4, 2000 (in Japanese).
 
 Translations (English to Japanese)
 ------
