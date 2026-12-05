@@ -7,58 +7,40 @@ redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+[Download the full CV (PDF)](/files/KASUYA_CV.pdf)
+
+Academic positions
+------
+* Professor, Faculty of Political Science and Economics, Waseda University, 2026–present
+* Professor, Department of Political Science, Faculty of Law, Keio University, 2012–2026
+* Associate Professor, Department of Political Science, Keio University, 2007–2012
+* Assistant Professor, Department of Political Science, Keio University, 2004–2006
+* Research Fellow (PD), Japan Society for the Promotion of Science, 2000–2003
 
 Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+------
+* Ph.D. in International Affairs, Graduate School of International Relations and Pacific Studies, University of California, San Diego, 2005
+* Doctoral Student, Graduate School of Law and Politics, University of Tokyo, 1994–1996
+* M.A. in Development Studies, Institute of Social Studies, The Hague, 1994
+* B.A. in Law, Department of Political Science, Keio University, 1991
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+Leadership in the profession
+------
+* President, International Political Science Association, 2025–2027
+* President-elect, International Political Science Association, 2023–2025
+* Founding Director, V-Dem East Asia Regional Center, 2019–present
+* President, Japan Association of Comparative Politics, 2022–2024
+* Vice President, International Political Science Association, 2018–2021
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+Visiting positions
+------
+* Visiting Scholar, V-Dem Institute, University of Gothenburg, 2019
+* Visiting Scholar, Center for Southeast Asia, De La Salle University, 2019
+* Visiting Scholar, Center on Democracy, Development, and the Rule of Law, Stanford University, 2010–2011
+* Visiting Scholar, Institute of Philippine Culture, Ateneo de Manila University, 2000–2001
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
-
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+Fellowships
+------
+* Abe Fellowship, 2010–2012
+* JSPS Fellowship, 2000–2003
+* Fulbright Scholarship, 1996–1997
