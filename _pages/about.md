@@ -44,7 +44,7 @@ Research interests
   <span class="tag">Party Politics</span>
   <span class="tag">Disinformation</span>
   <span class="tag">Southeast Asia</span
- <span class="tag">East Asia</span> 
+  <span class="tag">East Asia</span> 
   <span class="tag">The Philippines</span>
   <span class="tag">Japan</span>
 </div>
