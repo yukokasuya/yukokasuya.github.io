@@ -16,6 +16,8 @@ redirect_from:
     <div class="home-hero__links">
       <a href="mailto:yukokasuya@waseda.jp">Email</a>
       <a href="/files/KASUYA_CV.pdf">CV (PDF)</a>
+      <a href="https://scholar.google.com/citations?user=Nb_X3-AAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+      <a href="https://orcid.org/0000-0002-5324-3204" target="_blank" rel="noopener">ORCID</a>
       <a href="https://researchmap.jp/read0121497?lang=en" target="_blank" rel="noopener">researchmap</a>
       <a href="https://www.ipsa.org" target="_blank" rel="noopener">IPSA</a>
     </div>
