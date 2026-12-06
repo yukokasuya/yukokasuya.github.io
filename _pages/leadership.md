@@ -34,7 +34,7 @@ Editorial service
 ------
 * Book Review Editor, *Japanese Journal of Political Science*, 2018–2023
 * Editorial Board Member, *Journal of East Asian Studies*, 2026–present
-* * Editorial Board Member, *Asian Journal of Comparative Politics*, 2014–present
+* Editorial Board Member, *Asian Journal of Comparative Politics*, 2014–present
 * Editorial Board Member, *Asia Pacific Social Science Review*, 2012–present
 * Editorial Board Member, *Philippine Journal of Political Science*, 2010–present
 * Editorial Board Member, *Ajia Keizai*, 2016–2022
