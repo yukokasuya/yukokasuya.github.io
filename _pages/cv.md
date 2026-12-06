@@ -41,7 +41,6 @@ Leadership in the profession
 
 Grants and research funding
 ------
-Total career research funding as PI: ¥166,000,000 (approx. US$1.06 million)
 
 * Suntory Foundation Research Grant, 2026–2027
 * Grant-in-Aid for Challenging Exploratory Research (Exploratory Category), JSPS, 2025–2026
