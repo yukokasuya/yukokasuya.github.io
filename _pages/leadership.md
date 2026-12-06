@@ -14,11 +14,10 @@ I serve as President of the International Political Science Association for 2025
 * President-elect, 2023–2025
 * Vice President, 2018–2021
 * Executive Committee Member, 2016–2018
-* Co-session Chair, Comparative Politics General Session, IPSA World Congress, Brisbane, 2018
 
 V-Dem East Asia Regional Center
 ------
-I founded the V-Dem East Asia Regional Center in 2019 and have served as its Director since then. The Center works with the Varieties of Democracy (V-Dem) project to support research on the measurement of democracy and to share findings on the state of democracy in East Asia, including through workshops and the *Democracy Brief* series.
+I founded the V-Dem East Asia Regional Center in 2019 and have served as its Director since then. The Center works with the Varieties of Democracy (V-Dem) project to support research on the measurement of democracy and to share findings on the state of democracy in East Asia, including through workshops and the *Democracy Brief* series.　https://v-dem-eastasia.net/
 
 Professional associations
 ------
@@ -31,30 +30,24 @@ Professional associations
 * Auditor, Japanese Electoral Studies Association, 2016–2018
 * Lead Founder, Southeast Asia Comparative Studies Research Group, 2016–present
 
-Workshops for early-career scholars
-------
-* Co-leader, Publishing Workshop for Southeast Asian Politics Research, Singapore, July 2023
-* Co-leader, APSA-Asia Workshop, Bangkok, July 2022
-* Co-leader, APSA-Asia Workshop, online, August 2021
-
 Editorial service
 ------
-* Editor-in-Chief, *Japanese Political Science Review*, 2016–2018
 * Book Review Editor, *Japanese Journal of Political Science*, 2018–2023
-* Editorial Board Member, *Asian Journal of Comparative Politics*, 2014–present
+* Editorial Board Member, *Journal of East Asian Studies*, 2026–present
+* * Editorial Board Member, *Asian Journal of Comparative Politics*, 2014–present
 * Editorial Board Member, *Asia Pacific Social Science Review*, 2012–present
 * Editorial Board Member, *Philippine Journal of Political Science*, 2010–present
 * Editorial Board Member, *Ajia Keizai*, 2016–2022
+* Editor-in-Chief, *Japanese Political Science Review*, 2016–2018
 * Special Issue Editor, "Resisting autocratization: the protest–repression nexus in Hong Kong's Anti-ELAB Movement," *Japanese Journal of Political Science*, 22(4), 2021 (with Hans H. Tung)
 * Special Issue Editor, "Transformation of Dominant Parties in Asia," *Asian Journal of Comparative Politics*, 4(1), 2019 (with Siripan Nogsuan Sawasdee)
 
 Public and advisory service
 ------
 * External Advisory Committee Member, Japan Center for Historical Records, National Archives of Japan, 2026–2027
-* Support Member, Science Council of Japan, 2020–present
-* Review Board Member, Sakuradakai Foundation, 2021–present
+* Support Member, Science Council of Japan, 2020–2026
+* Review Board Member, Sakuradakai Foundation, 2021–2026
 * External Performance Examiner, Institute of Developing Economies, 2019–2023
-* Grant Proposal Reviewer, Japan Society for the Promotion of Science
 
 University administration
 ------
