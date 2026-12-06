@@ -8,7 +8,7 @@ alt_url: /ja/leadership/
 
 International Political Science Association (IPSA)
 ------
-I serve as President of the International Political Science Association for 2025–2027. IPSA is the global association of political scientists, bringing together national political science associations and individual scholars from around the world.
+I serve as President of the [International Political Science Association](https://www.ipsa.org) for 2025–2027. IPSA is the global association of political scientists, bringing together national political science associations and individual scholars from around the world.
 
 * President, 2025–2027
 * President-elect, 2023–2025
@@ -17,7 +17,9 @@ I serve as President of the International Political Science Association for 2025
 
 V-Dem East Asia Regional Center
 ------
-I founded the V-Dem East Asia Regional Center in 2019 and have served as its Director since then. The Center works with the Varieties of Democracy (V-Dem) project to support research on the measurement of democracy and to share findings on the state of democracy in East Asia, including through workshops and the *Democracy Brief* series.　https://v-dem-eastasia.net/
+I founded the V-Dem East Asia Regional Center in 2019 and have served as its Director since then. The Center works with the Varieties of Democracy (V-Dem) project to support research on the measurement of democracy and to share findings on the state of democracy in East Asia, including through workshops and the *Democracy Brief* series.
+
+Website: [v-dem-eastasia.net](https://v-dem-eastasia.net/)
 
 Professional associations
 ------

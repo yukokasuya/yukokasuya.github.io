@@ -10,7 +10,7 @@ alt_url: /leadership/
 
 世界政治学会（IPSA）
 ------
-2025–2027年、世界政治学会（International Political Science Association）の会長を務めています。IPSAは、世界各国の政治学会と政治学者が集う国際的な学会です。
+2025–2027年、[世界政治学会（International Political Science Association）](https://www.ipsa.org)の会長を務めています。IPSAは、世界各国の政治学会と政治学者が集う国際的な学会です。
 
 * 会長、2025–2027年
 * 次期会長、2023–2025年
@@ -19,7 +19,9 @@ alt_url: /leadership/
 
 V-Dem東アジア地域センター
 ------
-2019年にV-Dem東アジア地域センターを創設し、以来所長を務めています。同センターはV-Dem（Varieties of Democracy）プロジェクトと連携し、民主主義の測定に関する研究を支援するとともに、ワークショップや *Democracy Brief* シリーズなどを通じて東アジアの民主主義の現状を発信しています。https://v-dem-eastasia.net/
+2019年にV-Dem東アジア地域センターを創設し、以来所長を務めています。同センターはV-Dem（Varieties of Democracy）プロジェクトと連携し、民主主義の測定に関する研究を支援するとともに、ワークショップや *Democracy Brief* シリーズなどを通じて東アジアの民主主義の現状を発信しています。
+
+ウェブサイト：[v-dem-eastasia.net](https://v-dem-eastasia.net/)
 
 学会
 ------
