@@ -10,7 +10,7 @@ alt_url: /
   <img class="home-hero__avatar" src="/images/kasuya-profile-2026.jpg" alt="粕谷祐子">
   <div>
     <h1 class="home-hero__name">粕谷 祐子<small>Yuko Kasuya</small></h1>
-    <p class="home-hero__role">早稲田大学政治経済学術院 教授<br>世界政治学会（IPSA）会長</p>
+    <p class="home-hero__role">早稲田大学政治経済学術院 教授</p>
     <div class="home-hero__links">
       <a href="mailto:yukokasuya@waseda.jp">Email</a>
       <a href="/files/KASUYA_CV.pdf">CV（英文PDF）</a>
